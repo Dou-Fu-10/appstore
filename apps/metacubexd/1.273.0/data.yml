@@ -1,12 +1,5 @@
 additionalProperties:
   formFields:
-    - default: "metacubexd"
-      envKey: CONTAINER_NAME
-      labelEn: Container Name
-      labelZh: 容器名称
-      required: true
-      rule: paramCommon
-      type: text
     - default: "9079"
       envKey: PANEL_APP_PORT_HTTP
       labelEn: Dashboard Port

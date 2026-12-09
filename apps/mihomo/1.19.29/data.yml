@@ -1,12 +1,5 @@
 additionalProperties:
   formFields:
-    - default: "mihomo"
-      envKey: CONTAINER_NAME
-      labelEn: Container Name
-      labelZh: 容器名称
-      required: true
-      rule: paramCommon
-      type: text
     - default: "https://your-subscription-url.com/config"
       envKey: SUB_URL
       labelEn: Subscription URL

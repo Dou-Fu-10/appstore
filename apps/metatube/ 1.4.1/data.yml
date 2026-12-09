@@ -1,13 +1,5 @@
 additionalProperties:
   formFields:
-    - default: metatube
-      envKey: CONTAINER_NAME
-      labelEn: Container Name
-      labelZh: 容器名称
-      required: true
-      rule: paramCommon
-      type: text
-
     - default: 8080
       envKey: PORT_HTTP
       labelEn: HTTP Port
