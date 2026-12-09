@@ -7,7 +7,7 @@ additionalProperties:
       required: true
       rule: paramCommon
       type: text
-    - default: "18000"
+    - default: "9079"
       envKey: PANEL_APP_PORT_HTTP
       labelEn: Dashboard Port
       labelZh: 面板端口
