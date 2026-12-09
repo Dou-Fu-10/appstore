@@ -1,0 +1,13 @@
+additionalProperties:
+  key: tailscale
+  name: Tailscale
+  tags:
+    - Network
+  shortDescZh: 点对点私有组网工具，实现本地与跨网络设备互通
+  shortDescEn: Peer-to-peer private network for device interconnection
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  website: https://tailscale.com/
+  github: https://github.com/tailscale/tailscale
+  document: https://tailscale.com/kb

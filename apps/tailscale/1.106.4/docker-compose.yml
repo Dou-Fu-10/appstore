@@ -1,0 +1,15 @@
+services:
+  tailscale:
+    image: tailscale/tailscale:v1.106.4
+    container_name: ${CONTAINER_NAME}
+    hostname: tailscale-server
+    restart: always
+    network_mode: host
+    privileged: true
+    volumes:
+      - ./tailscale-state:/var/lib/tailscale
+    environment:
+      - TS_AUTHKEY=${TS_AUTHKEY:-}
+      - TS_STATE_DIR=/var/lib/tailscale
+    labels:
+      createdBy: "Apps"

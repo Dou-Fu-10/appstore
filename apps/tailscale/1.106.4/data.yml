@@ -1,0 +1,9 @@
+additionalProperties:
+  formFields:
+    - default: ""
+      edit: true
+      envKey: TS_AUTHKEY
+      labelEn: AuthKey
+      labelZh: AuthKey（可选，留空则启动后看日志登录）
+      required: false
+      type: text
