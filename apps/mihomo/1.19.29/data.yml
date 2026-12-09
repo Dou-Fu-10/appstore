@@ -1,5 +1,12 @@
 additionalProperties:
   formFields:
+    - default: "mihomo"
+      envKey: CONTAINER_NAME
+      labelEn: Container Name
+      labelZh: 容器名称
+      required: true
+      rule: paramCommon
+      type: text
     - default: "https://your-subscription-url.com/config"
       envKey: SUB_URL
       labelEn: Subscription URL
@@ -11,13 +18,6 @@ additionalProperties:
       labelEn: Update Cron
       labelZh: 订阅更新周期 (Cron表达式)
       required: true
-      type: text
-    - default: "mihomo"
-      envKey: CONTAINER_NAME
-      labelEn: Container Name
-      labelZh: 容器名称
-      required: true
-      rule: paramCommon
       type: text
     - default: "7890"
       envKey: MIXED_PORT
