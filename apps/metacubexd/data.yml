@@ -1,0 +1,14 @@
+additionalProperties:
+  key: metacubexd
+  name: metacubexd
+  tags:
+    - Tool
+    - WebUI
+  shortDescZh: metacubexd 是 Mihomo 官方 Web 仪表板，支持流量监控、节点切换、延迟测速、日志查看
+  shortDescEn: metacubexd is the official web dashboard for Mihomo
+  type: tool
+  crossVersionUpdate: true
+  limit: 0
+  website: https://github.com/MetaCubeX/metacubexd
+  github: https://github.com/MetaCubeX/metacubexd
+  document: https://github.com/MetaCubeX/metacubexd

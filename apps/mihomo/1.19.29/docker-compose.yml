@@ -1,0 +1,17 @@
+services:
+  mihomo:
+    image: metacubex/mihomo:v1.19.34
+    container_name: ${CONTAINER_NAME}
+    restart: always
+    network_mode: host
+    privileged: true
+    cap_add:
+      - NET_ADMIN
+      - SYS_MODULE
+    volumes:
+      - ./data:/root/.config/mihomo
+      - /dev/net/tun:/dev/net/tun
+      - /etc/timezone:/etc/timezone:ro
+      - /etc/localtime:/etc/localtime:ro
+    labels:
+      createdBy: "Apps"
