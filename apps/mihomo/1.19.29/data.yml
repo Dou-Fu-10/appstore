@@ -19,13 +19,6 @@ additionalProperties:
       required: true
       rule: paramCommon
       type: text
-    - default: "9097"
-      envKey: PANEL_APP_PORT_HTTP
-      labelEn: Dashboard Port
-      labelZh: 面板端口
-      required: true
-      rule: paramPort
-      type: number
     - default: "7890"
       envKey: MIXED_PORT
       labelEn: Proxy Port (Mixed)
