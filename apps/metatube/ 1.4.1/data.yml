@@ -1,6 +1,6 @@
 additionalProperties:
   formFields:
-    - default: 8080
+    - default: 8090
       envKey: PORT_HTTP
       labelEn: HTTP Port
       labelZh: HTTP 端口
@@ -11,15 +11,15 @@ additionalProperties:
     - default: ""
       envKey: HTTP_PROXY
       labelEn: HTTP Proxy (Optional)
-      labelZh: HTTP 代理地址（可选）
-      required: false
+      labelZh: HTTP 代理地址
+      required: true
       type: text
 
     - default: ""
       envKey: HTTPS_PROXY
       labelEn: HTTPS Proxy (Optional)
-      labelZh: HTTPS 代理地址（可选）
-      required: false
+      labelZh: HTTPS 代理地址
+      required: true
       type: text
 
     - default: metatube

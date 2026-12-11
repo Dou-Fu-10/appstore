@@ -16,5 +16,5 @@ MetaTube 是一款元数据刮削器，可从 JavDB、Aviation、FANZA 等多个
 | `META_DB_HOST` | 数据库主机 | `postgres` |
 | `META_DB_PORT` | 数据库端口 | `5432` |
 | `META_DB_NAME` | 数据库名 | `metatube` |
-| `HTTP_PROXY` | HTTP 代理（可选） | 空 |
-| `HTTPS_PROXY` | HTTPS 代理（可选） | 空 |
+| `HTTP_PROXY` | HTTP 代理 | 空 |
+| `HTTPS_PROXY` | HTTPS 代理 | 空 |

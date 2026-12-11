@@ -4,7 +4,10 @@ services:
     container_name: ${CONTAINER_NAME}
     restart: always
     network_mode: host
-    privileged: true
+    hostname: tailscale-server
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
     volumes:
       - ./tailscale-state:/var/lib/tailscale
     environment:
