@@ -4,6 +4,6 @@ additionalProperties:
       edit: true
       envKey: TS_AUTHKEY
       labelEn: AuthKey
-      labelZh: AuthKey（可选，留空则启动后看日志登录）
-      required: false
+      labelZh: AuthKey（必填，Tailscale预授权密钥，用于节点自动入网）
+      required: true
       type: text
