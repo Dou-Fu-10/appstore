@@ -1,9 +1,0 @@
-additionalProperties:
-  formFields:
-    - default: "9079"
-      envKey: PANEL_APP_PORT_HTTP
-      labelEn: Dashboard Port
-      labelZh: 面板端口
-      required: true
-      rule: paramPort
-      type: number
