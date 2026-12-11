@@ -2,15 +2,15 @@ services:
   mihomo:
     image: metacubex/mihomo:v1.19.34
     container_name: ${CONTAINER_NAME}
-    restart: always
+    restart: unless-stopped
     network_mode: host
     cap_add:
       - NET_ADMIN
-      - SYS_MODULE
     volumes:
       - ./data:/root/.config/mihomo
       - /dev/net/tun:/dev/net/tun
-      - /etc/timezone:/etc/timezone:ro
       - /etc/localtime:/etc/localtime:ro
+    environment:
+      - TZ=Asia/Shanghai
     labels:
       createdBy: "Apps"
