@@ -24,3 +24,15 @@
 - **查看日志**：`docker logs -f mihomo`
 
 ---
+
+## ❓ 常见问题
+
+**启动失败，日志显示 `Can't find MMDB`**  
+服务器无法访问 GitHub，安装脚本已内置国内镜像自动下载，如仍失败请手动执行：
+
+```
+cd /opt/1panel/apps/mihomo/你的容器名/data/
+wget -O https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.metadb
+docker restart 你的容器名
+```
+
