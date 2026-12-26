@@ -1,6 +1,6 @@
 services:
   tailscale:
-    image: tailscale/tailscale:v1.106.4
+    image: tailscale/tailscale:v1.106.6
     container_name: ${CONTAINER_NAME}
     restart: unless-stopped
     network_mode: host
@@ -13,6 +13,7 @@ services:
       - TS_AUTHKEY=${TS_AUTHKEY:-}
       - TS_STATE_DIR=/var/lib/tailscale
       - TS_HOSTNAME=tailscale-server
+      - TS_TAILSCALED_EXTRA_ARGS=--port=49427
       - TZ=Asia/Shanghai
     labels:
       createdBy: "Apps"
